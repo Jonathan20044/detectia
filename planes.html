@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planes - DetectIA</title>
+
+    <!-- TailwindCSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary': '#6366f1',
+                        'secondary': '#8b5cf6',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-slate-100 min-h-screen py-8 px-4">
+    <div class="max-w-4xl mx-auto">
+        <!-- Navbar simple -->
+        <header class="mb-8 flex items-center justify-between">
+            <div class="flex items-center space-x-2">
+                <span class="text-2xl">🤖</span>
+                <span class="text-xl font-bold text-gray-800">DetectIA</span>
+            </div>
+            <nav class="flex items-center space-x-4 text-sm font-medium">
+                <a href="index.html" class="text-gray-600 hover:text-primary transition-colors">Analizador</a>
+                <span class="text-primary font-semibold">Planes</span>
+            </nav>
+        </header>
+
+        <!-- Título -->
+        <section class="text-center mb-8">
+            <h1 class="text-4xl font-bold text-gray-800 mb-2">Planes de DetectIA</h1>
+            <p class="text-gray-600">Compara las opciones y elige la que mejor se adapte a ti.</p>
+        </section>
+
+        <!-- Tarjetas de planes -->
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
+            <!-- Plan Freemium -->
+            <div class="bg-white rounded-2xl shadow-xl p-6 border border-slate-200 flex flex-col">
+                <h2 class="text-xl font-bold text-primary mb-1">Plan Freemium</h2>
+                <p class="text-sm text-gray-600 mb-4">
+                    Ideal para quienes desean probar el detector y hacer análisis ocasionales.
+                </p>
+                <ul class="text-sm text-gray-700 space-y-2 list-disc list-inside flex-1">
+                    <li>Acceso gratuito con registro básico.</li>
+                    <li>Cantidad limitada de análisis por día.</li>
+                    <li>Longitud máxima de texto moderada.</li>
+                    <li>Porcentaje de probabilidad de IA.</li>
+                    <li>Resumen simple del análisis.</li>
+                </ul>
+                <p class="text-xs text-gray-500 mt-3">Perfecto para estudiantes que recién empiezan a usar la herramienta.</p>
+            </div>
+
+            <!-- Plan Premium -->
+            <div class="bg-white rounded-2xl shadow-xl p-6 border-2 border-amber-300 flex flex-col">
+                <h2 class="text-xl font-bold text-amber-600 mb-1">Plan Premium</h2>
+                <p class="text-sm text-gray-600 mb-4">
+                    Diseñado para uso frecuente de estudiantes, docentes y profesionales.
+                </p>
+                <ul class="text-sm text-gray-700 space-y-2 list-disc list-inside flex-1">
+                    <li>Más (o ilimitados) análisis mensuales.</li>
+                    <li>Admite textos más largos y complejos.</li>
+                    <li>Historial de análisis y reportes detallados.</li>
+                    <li>Indicadores ampliados y sugerencias avanzadas.</li>
+                    <li>Soporte prioritario y acceso a nuevas funciones.</li>
+                </ul>
+                <p class="text-xs text-gray-500 mt-3">Pensado para quienes requieren un análisis constante y profundo.</p>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="text-center mt-4 text-gray-500 text-sm">
+            <p>💻 DetectIA - Herramienta de análisis heurístico | 2025</p>
+            <p class="mt-1">Los resultados son estimaciones basadas en patrones comunes</p>
+        </footer>
+    </div>
+</body>
+</html>
